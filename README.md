@@ -15,19 +15,19 @@ Official releases, source code, issue trackers, and technical discussions are ho
 
 ---
 
-## Current Stable Releases (Client v3.4.0 · Server v3.3.2 · Android v3.3.1)
+## Current Stable Releases (Client v3.4.1 · Server v3.3.2 · Android v3.3.2)
 
 ### 1. USBAnywhere Client (Windows 10 / 11 & Linux)
 
-**Version 3.4.0** — [Primary Release Page](https://github.com/oscarlosu-lab/USBAnywhere/releases/tag/v3.4.0) | [Mirror Release](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/client-v3.4.0)
+**Version 3.4.1** — [Primary Release Page](https://github.com/oscarlosu-lab/USBAnywhere/releases/tag/v3.4.1) | [Mirror Release](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/client-v3.4.1)
 
 | Package | Architecture / OS | Format | Download Link |
 |---|---|---|---|
-| Windows Installer | Windows 10/11 x64 | Setup EXE | [USBAnywhere_Setup_v3.4.0.exe](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.0/USBAnywhere_Setup_v3.4.0.exe) |
-| Portable Archive | Windows 10/11 x64 | ZIP | [USBAnywhere-v3.4.0-x64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.0/USBAnywhere-v3.4.0-x64.zip) |
-| Portable Archive | Windows 10/11 ARM64 | ZIP | [USBAnywhere-v3.4.0-arm64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.0/USBAnywhere-v3.4.0-arm64.zip) |
-| Universal Linux Client & Server | Linux (`vhci_hcd` + `TCP 3241`) | TAR.GZ | [USBAnywhere-Linux-v3.4.0.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.0/USBAnywhere-Linux-v3.4.0.tar.gz) |
-| SHA-256 Checksums | All | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.0/SHA256SUMS.txt) |
+| Windows Installer | Windows 10/11 x64 | Setup EXE | [USBAnywhere_Setup_v3.4.1.exe](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.1/USBAnywhere_Setup_v3.4.1.exe) |
+| Portable Archive | Windows 10/11 x64 | ZIP | [USBAnywhere-v3.4.1-x64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.1/USBAnywhere-v3.4.1-x64.zip) |
+| Portable Archive | Windows 10/11 ARM64 | ZIP | [USBAnywhere-v3.4.1-arm64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.1/USBAnywhere-v3.4.1-arm64.zip) |
+| Universal Linux Client & Server | Linux (`vhci_hcd` + `TCP 3241`) | Shell Script | [install-server.sh](https://github.com/oscarlosu-lab/USBAnywhere/blob/main/scripts/install-server.sh) |
+| SHA-256 Checksums | All | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.4.1/SHA256SUMS.txt) |
 
 ---
 
@@ -45,12 +45,11 @@ Official releases, source code, issue trackers, and technical discussions are ho
 
 ### 3. USBAnywhere Android & Android TV
 
-**Version 3.3.1** — [Primary Release Page](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.3.1)
+**Version 3.3.2** — [Primary Release Page](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.3.2)
 
 | Package | Platform | Format | Download Link |
 |---|---|---|---|
-| Standalone Sideload Package | Android 8.0+ / Android TV / Shield | APK | [USBAnywhere-Android-v3.3.1.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.3.1/USBAnywhere-Android-v3.3.1.apk) |
-| SHA-256 Checksums | All | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.3.1/SHA256SUMS.txt) |
+| Standalone Sideload Package | Android 8.0+ / Android TV / Shield | APK | [USBAnywhere-Android-v3.3.2.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.3.2/USBAnywhere-Android-v3.3.2.apk) |
 
 ---
 
@@ -74,7 +73,7 @@ To verify the integrity of any downloaded package against its published SHA-256 
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash .\USBAnywhere_Setup_v3.4.0.exe -Algorithm SHA256
+Get-FileHash .\USBAnywhere_Setup_v3.4.1.exe -Algorithm SHA256
 ```
 
 ### Linux / macOS
