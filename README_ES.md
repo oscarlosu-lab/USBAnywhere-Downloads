@@ -17,7 +17,7 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ---
 
-## Versiones Estables Actuales (Cliente v3.6.2 · Servidor v3.5.1 · Android v3.5.0)
+## Versiones Estables Actuales (Cliente v3.6.2 · Servidor v3.5.2 · Android v3.5.0)
 
 ### 1. USBAnywhere Client (Windows 10 / 11 y Linux)
 
@@ -36,13 +36,13 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ### 2. USBAnywhere Server (Windows 10 / 11)
 
-**Versión 3.5.1** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.1) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.1)
+**Versión 3.5.2** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.2) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.2)
 
 | Paquete | Arquitectura | Formato | Enlace de Descarga |
 |---|---|---|---|
-| Instalador Windows | x64 | Setup EXE | [USBAnywhere-Server_Setup_v3.5.1.exe](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/USBAnywhere-Server_Setup_v3.5.1.exe) |
-| Archivo Portable | x64 | ZIP | [USBAnywhere-Server-v3.5.1-x64-Portable.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/USBAnywhere-Server-v3.5.1-x64-Portable.zip) |
-| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/SHA256SUMS.txt) |
+| Instalador Windows | x64 | Setup EXE | [USBAnywhere-Server_Setup_v3.5.2.exe](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/USBAnywhere-Server_Setup_v3.5.2.exe) |
+| Archivo Portable | x64 | ZIP | [USBAnywhere-Server-v3.5.2-x64-Portable.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/USBAnywhere-Server-v3.5.2-x64-Portable.zip) |
+| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/SHA256SUMS.txt) |
 
 ---
 
@@ -59,15 +59,15 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ### 4. USBAnywhere Server para macOS (Apple Silicon M1..M4 e Intel)
 
-**Versión 3.5.1** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.1) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.1) | [Guía de Documentación](https://github.com/oscarlosu-lab/USBAnywhere-Server/blob/main/docs/USAGE_MACOS_ES.md)
+**Versión 3.5.2** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.2) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.2) | [Guía de Documentación](https://github.com/oscarlosu-lab/USBAnywhere-Server/blob/main/docs/USAGE_MACOS_ES.md)
 
 | Paquete | Plataforma | Formato | Descarga / Instalación |
 |---|---|---|---|
 | Instalación Automática en 1 Clic | macOS 13+ (Ventura, Sonoma, Sequoia) | Script Shell | `curl -fsSL https://raw.githubusercontent.com/oscarlosu-lab/USBAnywhere-Server/main/scripts/install-server-mac.sh \| sudo bash` |
-| Binario Universal Nativo | macOS 13+ (Apple Silicon e Intel) | Binario | [usbanywhere-server-mac](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/usbanywhere-server-mac) |
-| Paquete Tarball | macOS 13+ (Universal) | TAR.GZ | [USBAnywhere-Server-macOS-v3.5.1.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/USBAnywhere-Server-macOS-v3.5.1.tar.gz) |
-| Archivo ZIP | macOS 13+ (Universal) | ZIP | [USBAnywhere-Server-macOS-v3.5.1.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/USBAnywhere-Server-macOS-v3.5.1.zip) |
-| Sumas SHA-256 | macOS | TXT | [SHA256SUMS-macOS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.1/SHA256SUMS-macOS.txt) |
+| Binario Universal Nativo | macOS 13+ (Apple Silicon e Intel) | Binario | [usbanywhere-server-mac](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/usbanywhere-server-mac) |
+| Paquete Tarball | macOS 13+ (Universal) | TAR.GZ | [USBAnywhere-Server-macOS-v3.5.2.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/USBAnywhere-Server-macOS-v3.5.2.tar.gz) |
+| Archivo ZIP | macOS 13+ (Universal) | ZIP | [USBAnywhere-Server-macOS-v3.5.2.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/USBAnywhere-Server-macOS-v3.5.2.zip) |
+| Sumas SHA-256 | macOS | TXT | [SHA256SUMS-macOS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.2/SHA256SUMS-macOS.txt) |
 
 ---
 
