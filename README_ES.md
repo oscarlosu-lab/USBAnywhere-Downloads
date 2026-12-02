@@ -14,6 +14,7 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 - **Android, Android TV y Meta Quest**: [oscarlosu-lab/USBAnywhere-Android](https://github.com/oscarlosu-lab/USBAnywhere-Android)
 - **Portal Web y Documentación**: [oscarlosu-lab.github.io/USBAnywhere](https://oscarlosu-lab.github.io/USBAnywhere/)
 - **Comunidad**: [r/UsbAnywhere](https://www.reddit.com/r/UsbAnywhere/)
+- **Canal de Telegram (Noticias y Releases)**: [t.me/oscarlosu_lab](https://t.me/oscarlosu_lab)
 
 ---
 

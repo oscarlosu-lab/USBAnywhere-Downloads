@@ -14,6 +14,7 @@ Official releases, source code, issue trackers, and technical discussions are ho
 - **Android, Android TV & Meta Quest**: [oscarlosu-lab/USBAnywhere-Android](https://github.com/oscarlosu-lab/USBAnywhere-Android)
 - **Web Portal & Documentation**: [oscarlosu-lab.github.io/USBAnywhere](https://oscarlosu-lab.github.io/USBAnywhere/)
 - **Community Forum**: [r/UsbAnywhere](https://www.reddit.com/r/UsbAnywhere/)
+- **Telegram News & Releases**: [t.me/oscarlosu_lab](https://t.me/oscarlosu_lab)
 
 ---
 
