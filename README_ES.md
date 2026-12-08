@@ -18,57 +18,57 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ---
 
-## Versiones Estables Actuales (Cliente v3.6.4 · Servidor v3.5.4 · Android v3.5.0)
+## Versiones Estables Actuales (Cliente v3.6.5 · Servidor v3.5.5 · Android v3.5.1)
 
 ### 1. USBAnywhere Client (Windows 10 / 11 y Linux)
 
-**Versión 3.6.4** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere/releases/tag/v3.6.4) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/client-v3.6.4)
+**Versión 3.6.5** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere/releases/tag/v3.6.5) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/client-v3.6.5)
 
 | Paquete | Arquitectura / SO | Formato | Enlace de Descarga |
 |---|---|---|---|
-| Instalador Windows | Windows 10/11 x64 | Setup EXE | [USBAnywhere_Setup_v3.6.4.exe](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.4/USBAnywhere_Setup_v3.6.4.exe) |
-| Archivo Portable | Windows 10/11 x64 | ZIP | [USBAnywhere-v3.6.4-x64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.4/USBAnywhere-v3.6.4-x64.zip) |
-| Archivo Portable | Windows 10/11 ARM64 | ZIP | [USBAnywhere-v3.6.4-arm64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.4/USBAnywhere-v3.6.4-arm64.zip) |
-| Paquete Cliente y Servidor Linux | Linux (`vhci_hcd` + `TCP 3241` + MCP) | TAR.GZ | [USBAnywhere-Linux-v3.6.4.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.4/USBAnywhere-Linux-v3.6.4.tar.gz) |
+| Instalador Windows | Windows 10/11 x64 | Setup EXE | [USBAnywhere_Setup_v3.6.5.exe](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.5/USBAnywhere_Setup_v3.6.5.exe) |
+| Archivo Portable | Windows 10/11 x64 | ZIP | [USBAnywhere-v3.6.5-x64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.5/USBAnywhere-v3.6.5-x64.zip) |
+| Archivo Portable | Windows 10/11 ARM64 | ZIP | [USBAnywhere-v3.6.5-arm64.zip](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.5/USBAnywhere-v3.6.5-arm64.zip) |
+| Paquete Cliente y Servidor Linux | Linux (`vhci_hcd` + `TCP 3241` + MCP) | TAR.GZ | [USBAnywhere-Linux-v3.6.5.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.5/USBAnywhere-Linux-v3.6.5.tar.gz) |
 | Instalador Universal Linux | Linux (`vhci_hcd` + `TCP 3241`) | Script Shell | [install-server.sh](https://github.com/oscarlosu-lab/USBAnywhere/blob/main/scripts/install-server.sh) |
-| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.4/SHA256SUMS.txt) |
+| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere/releases/download/v3.6.5/SHA256SUMS.txt) |
 
 ---
 
 ### 2. USBAnywhere Server (Windows 10 / 11)
 
-**Versión 3.5.4** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.4) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.4)
+**Versión 3.5.5** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.5) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.5)
 
 | Paquete | Arquitectura | Formato | Enlace de Descarga |
 |---|---|---|---|
-| Instalador Windows | x64 | Setup EXE | [USBAnywhere-Server_Setup_v3.5.4.exe](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/USBAnywhere-Server_Setup_v3.5.4.exe) |
-| Archivo Portable | x64 | ZIP | [USBAnywhere-Server-v3.5.4-x64-Portable.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/USBAnywhere-Server-v3.5.4-x64-Portable.zip) |
-| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/SHA256SUMS.txt) |
+| Instalador Windows | x64 | Setup EXE | [USBAnywhere-Server_Setup_v3.5.5.exe](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/USBAnywhere-Server_Setup_v3.5.5.exe) |
+| Archivo Portable | x64 | ZIP | [USBAnywhere-Server-v3.5.5-x64-Portable.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/USBAnywhere-Server-v3.5.5-x64-Portable.zip) |
+| Sumas SHA-256 | Todos | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/SHA256SUMS.txt) |
 
 ---
 
 ### 3. USBAnywhere Android, Android TV y Meta Quest
 
-**Versión 3.5.0** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.5.0) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/android-v3.5.0)
+**Versión 3.5.1** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.5.1) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/android-v3.5.1)
 
 | Paquete | Plataforma | Formato | Enlace de Descarga |
 |---|---|---|---|
-| Paquete Sideload Independiente | Android 8.0+ / Android TV / Shield / Meta Quest (Horizon OS) | APK | [USBAnywhere-Server-v3.5.0.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.0/USBAnywhere-Server-v3.5.0.apk) |
-| Sumas SHA-256 | Android | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.0/SHA256SUMS.txt) |
+| Paquete Sideload Independiente | Android 8.0+ / Android TV / Shield / Meta Quest (Horizon OS) | APK | [USBAnywhere-Server-v3.5.1.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.1/USBAnywhere-Server-v3.5.1.apk) |
+| Sumas SHA-256 | Android | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.1/SHA256SUMS.txt) |
 
 ---
 
 ### 4. USBAnywhere Server para macOS (Apple Silicon M1..M4 e Intel)
 
-**Versión 3.5.4** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.4) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.4) | [Guía de Documentación](https://github.com/oscarlosu-lab/USBAnywhere-Server/blob/main/docs/USAGE_MACOS_ES.md)
+**Versión 3.5.5** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/tag/v3.5.5) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/server-v3.5.5) | [Guía de Documentación](https://github.com/oscarlosu-lab/USBAnywhere-Server/blob/main/docs/USAGE_MACOS_ES.md)
 
 | Paquete | Plataforma | Formato | Descarga / Instalación |
 |---|---|---|---|
 | Instalación Automática en 1 Clic | macOS 13+ (Ventura, Sonoma, Sequoia) | Script Shell | `curl -fsSL https://raw.githubusercontent.com/oscarlosu-lab/USBAnywhere-Server/main/scripts/install-server-mac.sh \| sudo bash` |
-| Binario Universal Nativo | macOS 13+ (Apple Silicon e Intel) | Binario | [usbanywhere-server-mac](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/usbanywhere-server-mac) |
-| Paquete Tarball | macOS 13+ (Universal) | TAR.GZ | [USBAnywhere-Server-macOS-v3.5.4.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/USBAnywhere-Server-macOS-v3.5.4.tar.gz) |
-| Archivo ZIP | macOS 13+ (Universal) | ZIP | [USBAnywhere-Server-macOS-v3.5.4.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/USBAnywhere-Server-macOS-v3.5.4.zip) |
-| Sumas SHA-256 | macOS | TXT | [SHA256SUMS-macOS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.4/SHA256SUMS-macOS.txt) |
+| Binario Universal Nativo | macOS 13+ (Apple Silicon e Intel) | Binario | [usbanywhere-server-mac](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/usbanywhere-server-mac) |
+| Paquete Tarball | macOS 13+ (Universal) | TAR.GZ | [USBAnywhere-Server-macOS-v3.5.5.tar.gz](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/USBAnywhere-Server-macOS-v3.5.5.tar.gz) |
+| Archivo ZIP | macOS 13+ (Universal) | ZIP | [USBAnywhere-Server-macOS-v3.5.5.zip](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/USBAnywhere-Server-macOS-v3.5.5.zip) |
+| Sumas SHA-256 | macOS | TXT | [SHA256SUMS-macOS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases/download/v3.5.5/SHA256SUMS-macOS.txt) |
 
 ---
 
@@ -78,7 +78,7 @@ Para verificar la integridad de cualquier paquete descargado frente a su suma SH
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash .\USBAnywhere_Setup_v3.6.4.exe -Algorithm SHA256
+Get-FileHash .\USBAnywhere_Setup_v3.6.5.exe -Algorithm SHA256
 ```
 
 ### Linux / macOS
