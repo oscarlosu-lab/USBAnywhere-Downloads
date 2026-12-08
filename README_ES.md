@@ -18,7 +18,7 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ---
 
-## Versiones Estables Actuales (Cliente v3.6.5 · Servidor v3.5.5 · Android v3.5.1)
+## Versiones Estables Actuales (Cliente v3.6.5 · Servidor v3.5.5 · Android v3.5.2)
 
 ### 1. USBAnywhere Client (Windows 10 / 11 y Linux)
 
@@ -49,12 +49,12 @@ Las versiones oficiales, el código fuente, el seguimiento de incidencias y los 
 
 ### 3. USBAnywhere Android, Android TV y Meta Quest
 
-**Versión 3.5.1** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.5.1) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/android-v3.5.1)
+**Versión 3.5.2** — [Página Principal de Release](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/tag/v3.5.2) | [Release Espejo](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases/tag/android-v3.5.2)
 
 | Paquete | Plataforma | Formato | Enlace de Descarga |
 |---|---|---|---|
-| Paquete Sideload Independiente | Android 8.0+ / Android TV / Shield / Meta Quest (Horizon OS) | APK | [USBAnywhere-Server-v3.5.1.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.1/USBAnywhere-Server-v3.5.1.apk) |
-| Sumas SHA-256 | Android | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.1/SHA256SUMS.txt) |
+| Paquete Sideload Independiente | Android 8.0+ / Android TV / Shield / Meta Quest (Horizon OS) | APK | [USBAnywhere-Server-v3.5.2.apk](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.2/USBAnywhere-Server-v3.5.2.apk) |
+| Sumas SHA-256 | Android | TXT | [SHA256SUMS.txt](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases/download/v3.5.2/SHA256SUMS.txt) |
 
 ---
 
