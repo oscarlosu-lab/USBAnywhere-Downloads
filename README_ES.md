@@ -1,5 +1,10 @@
 # USBAnywhere — Archivo Oficial de Distribución y Espejo
 
+[![Descargas Suite](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/oscarlosu-lab/oscarlosu-lab/main/badges/usbanywhere-suite.json&style=flat-square&logo=github&label=Descargas%20Suite)](https://github.com/oscarlosu-lab/USBAnywhere/releases)
+[![Descargas Cliente](https://img.shields.io/github/downloads/oscarlosu-lab/USBAnywhere/total?style=flat-square&logo=github&color=blue&label=Descargas%20Cliente)](https://github.com/oscarlosu-lab/USBAnywhere/releases)
+[![Descargas Servidor](https://img.shields.io/github/downloads/oscarlosu-lab/USBAnywhere-Server/total?style=flat-square&logo=github&color=2563eb&label=Descargas%20Servidor)](https://github.com/oscarlosu-lab/USBAnywhere-Server/releases)
+[![Descargas Android](https://img.shields.io/github/downloads/oscarlosu-lab/USBAnywhere-Android/total?style=flat-square&logo=github&color=10b981&label=Descargas%20Android)](https://github.com/oscarlosu-lab/USBAnywhere-Android/releases)
+[![Descargas Mirror](https://img.shields.io/github/downloads/oscarlosu-lab/USBAnywhere-Downloads/total?style=flat-square&logo=github&color=0ea5e9&label=Descargas%20Mirror)](https://github.com/oscarlosu-lab/USBAnywhere-Downloads/releases)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Apoyar%20Proyecto-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/oscarlosu)
 [![Licencia](https://img.shields.io/badge/Licencia-GPLv3-blue.svg?style=flat-square)](https://www.gnu.org/licenses/gpl-3.0)
 
